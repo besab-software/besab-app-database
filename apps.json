@@ -1,7 +1,619 @@
 {
   "schema_version": 1,
-  "version": "0.1",
-  "status": "draft",
+  "version": "1.0",
+  "status": "released",
   "updated": "2026-12-16",
-  "apps": []
-} 
+  "categories": {
+    "STREAMING_VIDEO": "Streaming – Video",
+    "STREAMING_AUDIO": "Streaming – Audio",
+    "SPEEDTEST": "Speedtest",
+    "KI": "KI-Nutzung",
+    "SURFEN": "Surfen",
+    "EMAIL": "E-Mail",
+    "MESSENGER": "Messenger",
+    "SOCIAL_MEDIA": "Soziale Netzwerke",
+    "NAVIGATION": "Navigation",
+    "NETZWERKANALYSE": "Netzwerkanalyse",
+    "STANDORTANALYSE": "Standortanalyse",
+    "MOBILFUNKANALYSE": "Mobilfunkanalyse",
+    "RECORDER_BEDIENUNG": "Recorder-Bedienung",
+    "SYSTEM_OBERFLAECHE": "Systemoberfläche",
+    "ANDERE_APP": "Andere App"
+  },
+  "apps": [
+    {
+      "package_id": "com.google.android.youtube",
+      "name": "YouTube",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.google.android.youtube"
+    },
+    {
+      "package_id": "com.netflix.mediaclient",
+      "name": "Netflix",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient"
+    },
+    {
+      "package_id": "com.amazon.avod.thirdpartyclient",
+      "name": "Prime Video",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient"
+    },
+    {
+      "package_id": "com.disney.disneyplus",
+      "name": "Disney+",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.disney.disneyplus"
+    },
+    {
+      "package_id": "tv.twitch.android.app",
+      "name": "Twitch",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app"
+    },
+    {
+      "package_id": "de.swr.avp.ard",
+      "name": "ARD Mediathek",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.swr.avp.ard"
+    },
+    {
+      "package_id": "com.zdf.android.mediathek",
+      "name": "ZDF",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.zdf.android.mediathek"
+    },
+    {
+      "package_id": "de.rtli.tvnow",
+      "name": "RTL+",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.rtli.tvnow"
+    },
+    {
+      "package_id": "de.prosiebensat1digital.seventv",
+      "name": "Joyn",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.prosiebensat1digital.seventv"
+    },
+    {
+      "package_id": "com.dazn",
+      "name": "DAZN",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.dazn"
+    },
+    {
+      "package_id": "de.sky.online",
+      "name": "WOW",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.sky.online"
+    },
+    {
+      "package_id": "de.telekom.magentatv.mobile",
+      "name": "MagentaTV",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.telekom.magentatv.mobile"
+    },
+    {
+      "package_id": "de.telekom.entertaintv.smartphone",
+      "name": "MagentaTV",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.telekom.entertaintv.smartphone",
+      "legacy": true
+    },
+    {
+      "package_id": "de.exaring.waipu",
+      "name": "waipu.tv",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.exaring.waipu"
+    },
+    {
+      "package_id": "com.cbs.ca",
+      "name": "Paramount+",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.cbs.ca"
+    },
+    {
+      "package_id": "com.cbs.app",
+      "name": "Paramount+",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.cbs.app"
+    },
+    {
+      "package_id": "com.apple.atve.androidtv.appletv",
+      "name": "Apple TV",
+      "category": "STREAMING_VIDEO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.apple.atve.androidtv.appletv"
+    },
+    {
+      "package_id": "com.spotify.music",
+      "name": "Spotify",
+      "category": "STREAMING_AUDIO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.spotify.music"
+    },
+    {
+      "package_id": "com.google.android.apps.youtube.music",
+      "name": "YouTube Music",
+      "category": "STREAMING_AUDIO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music"
+    },
+    {
+      "package_id": "com.apple.android.music",
+      "name": "Apple Music",
+      "category": "STREAMING_AUDIO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.apple.android.music"
+    },
+    {
+      "package_id": "com.amazon.mp3",
+      "name": "Amazon Music",
+      "category": "STREAMING_AUDIO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.amazon.mp3"
+    },
+    {
+      "package_id": "deezer.android.app",
+      "name": "Deezer",
+      "category": "STREAMING_AUDIO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=deezer.android.app"
+    },
+    {
+      "package_id": "com.aspiro.tidal",
+      "name": "TIDAL",
+      "category": "STREAMING_AUDIO",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.aspiro.tidal"
+    },
+    {
+      "package_id": "de.speedtest.besab",
+      "name": "BESAB Speedtest",
+      "category": "SPEEDTEST",
+      "source": "BESAB_APK"
+    },
+    {
+      "package_id": "de.itfamily.besab",
+      "name": "BESAB Speedtest",
+      "category": "SPEEDTEST",
+      "source": "BESAB_APK",
+      "legacy": true
+    },
+    {
+      "package_id": "de.itfamily.besab.test1476",
+      "name": "BESAB Speedtest",
+      "category": "SPEEDTEST",
+      "source": "BESAB_APK",
+      "legacy": true
+    },
+    {
+      "package_id": "org.zwanoo.android.speedtest",
+      "name": "Ookla Speedtest",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=org.zwanoo.android.speedtest"
+    },
+    {
+      "package_id": "com.netflix.Speedtest",
+      "name": "FAST Speed Test",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.netflix.Speedtest"
+    },
+    {
+      "package_id": "com.nperf.tester",
+      "name": "nPerf",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nperf.tester"
+    },
+    {
+      "package_id": "com.staircase3.opensignal",
+      "name": "Opensignal",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.staircase3.opensignal"
+    },
+    {
+      "package_id": "meteor.test.and.grade.internet.connection.speed",
+      "name": "Meteor",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=meteor.test.and.grade.internet.connection.speed"
+    },
+    {
+      "package_id": "com.ubnt.usurvey",
+      "name": "WiFiman",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.ubnt.usurvey"
+    },
+    {
+      "package_id": "com.zafaco.breitbandmessung",
+      "name": "Mobilfunk-Check (Bundesnetzagentur)",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.zafaco.breitbandmessung"
+    },
+    {
+      "package_id": "com.zafaco.nachweisverfahren",
+      "name": "Nachweisverfahren Mobilfunk (Bundesnetzagentur)",
+      "category": "SPEEDTEST",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.zafaco.nachweisverfahren"
+    },
+    {
+      "package_id": "com.openai.chatgpt",
+      "name": "ChatGPT",
+      "category": "KI",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+    },
+    {
+      "package_id": "com.anthropic.claude",
+      "name": "Claude",
+      "category": "KI",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.anthropic.claude"
+    },
+    {
+      "package_id": "com.google.android.apps.bard",
+      "name": "Google Gemini",
+      "category": "KI",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard"
+    },
+    {
+      "package_id": "com.microsoft.office.officehubrow",
+      "name": "Microsoft Copilot (Microsoft 365)",
+      "category": "KI",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.microsoft.office.officehubrow"
+    },
+    {
+      "package_id": "com.microsoft.copilot",
+      "name": "Microsoft Copilot",
+      "category": "KI",
+      "source": "APK_ARCHIVE",
+      "source_url": "https://www.apkmirror.com/apk/microsoft-corporation/microsoft-copilot/microsoft-copilot-30-0-44081400-release/microsoft-copilot-30-0-440814001-android-apk-download/",
+      "legacy": true
+    },
+    {
+      "package_id": "ai.perplexity.app.android",
+      "name": "Perplexity",
+      "category": "KI",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=ai.perplexity.app.android"
+    },
+    {
+      "package_id": "com.deepseek.chat",
+      "name": "DeepSeek",
+      "category": "KI",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.deepseek.chat"
+    },
+    {
+      "package_id": "ai.x.grok",
+      "name": "Grok",
+      "category": "KI",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=ai.x.grok"
+    },
+    {
+      "package_id": "com.android.chrome",
+      "name": "Google Chrome",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.android.chrome"
+    },
+    {
+      "package_id": "com.sec.android.app.sbrowser",
+      "name": "Samsung Internet / Samsung Browser",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.sec.android.app.sbrowser"
+    },
+    {
+      "package_id": "org.mozilla.firefox",
+      "name": "Mozilla Firefox",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=org.mozilla.firefox"
+    },
+    {
+      "package_id": "com.microsoft.emmx",
+      "name": "Microsoft Edge",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.microsoft.emmx"
+    },
+    {
+      "package_id": "com.brave.browser",
+      "name": "Brave",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.brave.browser"
+    },
+    {
+      "package_id": "com.opera.browser",
+      "name": "Opera",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.opera.browser"
+    },
+    {
+      "package_id": "com.duckduckgo.mobile.android",
+      "name": "DuckDuckGo",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android"
+    },
+    {
+      "package_id": "com.vivaldi.browser",
+      "name": "Vivaldi",
+      "category": "SURFEN",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.vivaldi.browser"
+    },
+    {
+      "package_id": "com.google.android.gm",
+      "name": "Gmail",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.google.android.gm"
+    },
+    {
+      "package_id": "com.microsoft.office.outlook",
+      "name": "Microsoft Outlook",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook"
+    },
+    {
+      "package_id": "com.samsung.android.email.provider",
+      "name": "Samsung Email",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.samsung.android.email.provider"
+    },
+    {
+      "package_id": "ch.protonmail.android",
+      "name": "Proton Mail",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=ch.protonmail.android"
+    },
+    {
+      "package_id": "net.thunderbird.android",
+      "name": "Thunderbird",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=net.thunderbird.android"
+    },
+    {
+      "package_id": "com.fsck.k9",
+      "name": "K-9 Mail",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.fsck.k9"
+    },
+    {
+      "package_id": "de.gmx.mobile.android.mail",
+      "name": "GMX Mail",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.gmx.mobile.android.mail"
+    },
+    {
+      "package_id": "de.web.mobile.android.mail",
+      "name": "WEB.DE Mail",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=de.web.mobile.android.mail"
+    },
+    {
+      "package_id": "com.yahoo.mobile.client.android.mail",
+      "name": "Yahoo Mail",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.mail"
+    },
+    {
+      "package_id": "org.kman.AquaMail",
+      "name": "Aqua Mail",
+      "category": "EMAIL",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=org.kman.AquaMail"
+    },
+    {
+      "package_id": "com.whatsapp",
+      "name": "WhatsApp",
+      "category": "MESSENGER",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.whatsapp"
+    },
+    {
+      "package_id": "com.whatsapp.w4b",
+      "name": "WhatsApp Business",
+      "category": "MESSENGER",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.whatsapp.w4b"
+    },
+    {
+      "package_id": "org.telegram.messenger",
+      "name": "Telegram",
+      "category": "MESSENGER",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=org.telegram.messenger"
+    },
+    {
+      "package_id": "org.thoughtcrime.securesms",
+      "name": "Signal",
+      "category": "MESSENGER",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms"
+    },
+    {
+      "package_id": "com.facebook.orca",
+      "name": "Messenger",
+      "category": "MESSENGER",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.facebook.orca"
+    },
+    {
+      "package_id": "com.facebook.katana",
+      "name": "Facebook",
+      "category": "SOCIAL_MEDIA",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.facebook.katana"
+    },
+    {
+      "package_id": "com.instagram.android",
+      "name": "Instagram",
+      "category": "SOCIAL_MEDIA",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.instagram.android"
+    },
+    {
+      "package_id": "com.zhiliaoapp.musically",
+      "name": "TikTok",
+      "category": "SOCIAL_MEDIA",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically"
+    },
+    {
+      "package_id": "com.snapchat.android",
+      "name": "Snapchat",
+      "category": "SOCIAL_MEDIA",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.snapchat.android"
+    },
+    {
+      "package_id": "com.linkedin.android",
+      "name": "LinkedIn",
+      "category": "SOCIAL_MEDIA",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.linkedin.android"
+    },
+    {
+      "package_id": "com.reddit.frontpage",
+      "name": "Reddit",
+      "category": "SOCIAL_MEDIA",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage"
+    },
+    {
+      "package_id": "com.twitter.android",
+      "name": "X",
+      "category": "SOCIAL_MEDIA",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.twitter.android"
+    },
+    {
+      "package_id": "com.google.android.apps.maps",
+      "name": "Google Maps",
+      "category": "NAVIGATION",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps"
+    },
+    {
+      "package_id": "com.waze",
+      "name": "Waze",
+      "category": "NAVIGATION",
+      "source": "GOOGLE_PLAY",
+      "source_url": "https://play.google.com/store/apps/details?id=com.waze"
+    },
+    {
+      "package_id": "de.pingrec.besab",
+      "name": "BESAB Ping Tool",
+      "category": "NETZWERKANALYSE",
+      "source": "BESAB_APK"
+    },
+    {
+      "package_id": "de.itfamily.pingtool.spike",
+      "name": "BESAB Ping Tool",
+      "category": "NETZWERKANALYSE",
+      "source": "BESAB_APK",
+      "legacy": true
+    },
+    {
+      "package_id": "de.gpsoverlay.besab",
+      "name": "BESAB GPS Overlay",
+      "category": "STANDORTANALYSE",
+      "source": "BESAB_APK"
+    },
+    {
+      "package_id": "de.besab.gpsoverlay",
+      "name": "BESAB GPS Overlay",
+      "category": "STANDORTANALYSE",
+      "source": "BESAB_APK",
+      "legacy": true
+    },
+    {
+      "package_id": "de.mrec.besab",
+      "name": "BESAP Mobilfunkrecorder",
+      "category": "RECORDER_BEDIENUNG",
+      "source": "BESAB_APK"
+    },
+    {
+      "package_id": "de.mobilfunk.recorder.v23test",
+      "name": "BESAP Mobilfunkrecorder",
+      "category": "RECORDER_BEDIENUNG",
+      "source": "BESAB_APK",
+      "legacy": true
+    },
+    {
+      "package_id": "com.sec.android.app.launcher",
+      "name": "Samsung One UI Startbildschirm",
+      "category": "SYSTEM_OBERFLAECHE",
+      "source": "BESAB_RECORDER_SYSTEM_LIST"
+    },
+    {
+      "package_id": "com.android.systemui",
+      "name": "Android-Systemoberfläche",
+      "category": "SYSTEM_OBERFLAECHE",
+      "source": "BESAB_RECORDER_SYSTEM_LIST"
+    },
+    {
+      "package_id": "com.android.launcher",
+      "name": "Android Launcher",
+      "category": "SYSTEM_OBERFLAECHE",
+      "source": "BESAB_RECORDER_SYSTEM_LIST"
+    },
+    {
+      "package_id": "com.android.launcher2",
+      "name": "Android Launcher 2",
+      "category": "SYSTEM_OBERFLAECHE",
+      "source": "BESAB_RECORDER_SYSTEM_LIST"
+    },
+    {
+      "package_id": "com.android.launcher3",
+      "name": "Android Launcher 3",
+      "category": "SYSTEM_OBERFLAECHE",
+      "source": "BESAB_RECORDER_SYSTEM_LIST"
+    },
+    {
+      "package_id": "com.google.android.apps.nexuslauncher",
+      "name": "Pixel Launcher",
+      "category": "SYSTEM_OBERFLAECHE",
+      "source": "BESAB_RECORDER_SYSTEM_LIST"
+    }
+  ]
+}
